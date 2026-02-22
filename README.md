@@ -16,4 +16,4 @@ uv run main.py
 ## Files
 - `wallet.py` - Wallet class
 - `blockchain.py` - Transaction, Block, GenesisBlock, Blockchain classes
-- `main.py` - Interactive menu
+- `main.py` - Interactive menu# Simple-Blockchain-Simulator
